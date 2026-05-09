@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amplop Ucapan 💌</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffe4ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.envelope {
+  width: 300px;
+  height: 200px;
+  background: #ffb6c1;
+  position: relative;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.flap {
+  width: 0;
+  height: 0;
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  border-bottom: 100px solid #ff99aa;
+  position: absolute;
+  top: 0;
+  transform-origin: top;
+  transition: 0.5s;
+}
+
+.message {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  display: none;
+  text-align: center;
+  font-size: 14px;
+}
+
+.open .flap {
+  transform: rotateX(180deg);
+}
+
+.open .message {
+  display: block;
+}
+
+.title {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="envelope" onclick="this.classList.toggle('open')">
+  <div class="flap"></div>
+  <div class="title">💌 Klik untuk buka</div>
+
+  <div class="message">
+    <p><b>Dari:</b> adek gantengg bangett</p>
+    <p><b>Untuk:</b> kakak aku yang cantikkk</p>
+    <hr>
+    <p>
+    kakakkk selamatt ulang tahuunn yang ke 1t tahuunnnnnn YEYYYY pasti kakakk senengg bisa ngerayain ulta bareng akuu, kan lahir e emang barenggg hihiii... semoga jadi anak yang berbakti kepada orang tua, panjang umurnyaa, sehatt selaluuu, semoga jadii jodohh akuuuu yaaa AAMIINNN YA ALLAHHH, semoga di tahun ini dan seterusnya bisa selamanyaa yaaaa, ehh kalo nangiss gapapaa nangiss ajaa aku tau kok kakak nangis bukan karna aku nakal atau aku ngeselin lagii, kakak nangis kan karna terhuraaaa.. pasti kakak blom pernah yaa?? di giniin sama masa lalu kakak yaaa.. hihiii makasii yaa kakakk cantikk uda nemenin harii² kuuu susah senang nya akuu, aku bakal berusaha buat dapetin pean.. aman kokk aku bakal jadi lelaki yang jadi idaman kakakk, kakak emangg kakak terbaikk, tercantik, terLUARRR BIASAAAA hihii makasii yakk uda saling jaga hubungan ade kakak inii aku gamau lepas dari itu, semoga sampai tujuan itu yakkk.. akan ku sembuhkan luka yang pernah disakit i oleh lelaki bajingan itu, seperti bunga indah yang pernah dipetik paksa dan aku datang untuk merawatnya lagi hingga bunga itu bermekar indah lagi.
+    </p>
+    <p><b>LOVVEEE YOUUUU KAKAKK NUKEEE 🤍💐</b></p>
+  </div>
+</div>
+
+</body>
+</html>
